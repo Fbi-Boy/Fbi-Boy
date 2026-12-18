@@ -1,182 +1,158 @@
-# F4B0Y — Software Developer
+<!--
+  F4B0Y | GitHub Profile README
+  Keep project claims and technology badges aligned with real repository work.
+-->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:21152E,50:7135A8,100:A855F7&text=F4B0Y&fontColor=FFFFFF&fontSize=65&fontAlignY=38&desc=Building%20Software.%20Exploring%20Intelligence.&descAlignY=58&descSize=15" width="100%" alt="F4B0Y banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:111827,45:312e81,100:7c3aed&text=F4B0Y&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=WEB%20DEVELOPMENT%20%E2%80%A2%20MOBILE%20APPS%20%E2%80%A2%20AI%20AUTOMATION&descAlignY=59&descSize=13" width="100%" alt="F4B0Y — Web Development, Mobile Apps, and AI Automation" />
 
-**Software Developer · Web Engineer · AI Builder**
+<br/>
 
-Building useful digital products through engineering, experimentation, and continuous improvement.
+# Hey, I'm Fabi 👋
+
+### Informatics Student · Aspiring Software Developer
+
+I build practical web and mobile applications, explore backend engineering, and experiment with AI-powered automation.
+
+<img src="./assets/zenitsu-transparent.gif" width="150" alt="Animated Zenitsu character" />
 
 <br/>
 
 <a href="https://github.com/Fbi-Boy">
-  <img src="https://komarev.com/ghpvc/?username=Fbi-Boy&style=flat-square&color=9333EA&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=Fbi-Boy&style=for-the-badge&color=6d28d9&label=PROFILE+VIEWS" alt="Profile views" />
 </a>
 <a href="https://github.com/Fbi-Boy?tab=followers">
-  <img src="https://img.shields.io/github/followers/Fbi-Boy?style=flat-square&color=9333EA&label=FOLLOWERS"/>
+  <img src="https://img.shields.io/github/followers/Fbi-Boy?style=for-the-badge&color=6d28d9&label=FOLLOWERS" alt="GitHub followers" />
 </a>
 <a href="https://github.com/Fbi-Boy?tab=repositories">
-  <img src="https://img.shields.io/github/stars/Fbi-Boy?style=flat-square&color=9333EA&label=STARS"/>
+  <img src="https://img.shields.io/github/stars/Fbi-Boy?style=for-the-badge&color=6d28d9&label=STARS" alt="GitHub stars" />
 </a>
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## 🧑‍💻 About Me
 
-I'm a software developer interested in building practical, scalable, and well-engineered digital products.
+- 🎓 Studying **Information Technology** and continuously strengthening my software engineering fundamentals.
+- 🌐 Interested in **backend and web development**, especially Laravel and REST API development.
+- 📱 Building cross-platform mobile applications with **Flutter**.
+- 🤖 Exploring **AI agents, workflow automation, and practical AI integrations**.
+- 🧠 Improving my understanding of databases, clean code, system design, and application architecture.
 
-My interests span across web development, mobile applications, AI-powered systems, and software architecture.
+> I enjoy understanding how things work, turning ideas into useful applications, and improving a project one iteration at a time.
 
-- **Web Engineering** — Developing modern web applications and backend systems.
-- **Mobile Development** — Building cross-platform applications and API integrations.
-- **AI & Automation** — Exploring intelligent agents, automation, and AI workflows.
-- **Software Engineering** — Learning clean architecture, system design, security, and database optimization.
-- **Research Interests** — Exploring the possibilities of AI and quantum computing.
+## 🛠️ Tech Stack
 
-> I believe good software is not just about making things work. It's about making them reliable, maintainable, and useful.
-
----
-
-## 02 / TECHNOLOGY
-
-**Languages**
+**Languages & Web**
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,python,js,ts,dart,kotlin,java,cpp&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=php,python,javascript,dart,html,css&theme=dark" alt="PHP, Python, JavaScript, Dart, HTML, CSS" />
 </p>
 
-**Backend & Frameworks**
+**Frameworks & Platforms**
 
 <p>
-<img src="https://skillicons.dev/icons?i=laravel,nodejs,express,react,tailwind,alpinejs,flutter&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,tailwind,alpinejs,firebase,mysql&theme=dark" alt="Laravel, Flutter, Tailwind CSS, Alpine.js, Firebase, MySQL" />
 </p>
 
-**Database & Infrastructure**
+**Tools & Workflow**
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase,docker,linux,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux&theme=dark" alt="Git, GitHub, VS Code, Postman, Figma, Linux" />
 </p>
 
-**Development Tools**
+## 🚀 Featured Projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,phpstorm,postman,figma,vite,github&theme=dark" />
-</p>
+### 1. Universal Task AI
+**Python · AI Agents · Automation**
 
----
+A modular AI assistant project exploring task planning, execution, review, and workflow automation across web and local environments.
 
-## 03 / SELECTED PROJECTS
+- Modular task orchestration
+- AI-assisted planning and execution
+- Workflow and tool integrations
 
-### 01. Universal Task AI
+[View repository](https://github.com/Fbi-Boy/universal-task-ai)
 
-**AI · Automation · System Engineering**
+### 2. Madura Mart
+**Laravel · MySQL · Web Application**
 
-A modular AI assistant concept designed to coordinate tasks, automate workflows, and connect intelligent agents with practical development environments.
-
-- Multi-agent orchestration
-- Task planning and execution
-- Workflow automation
-- Security and execution pipelines
-
-[Explore Repository →](https://github.com/Fbi-Boy/universal-task-ai)
-
----
-
-### 02. Madura Mart
-
-**Laravel · MySQL · E-commerce Management**
-
-A retail management system with role-based access and operational workflows.
+A retail management application focused on day-to-day store operations and role-based workflows.
 
 - Multi-role user management
-- Point of Sale and cashier operations
-- Warehouse and inventory management
-- Purchasing and delivery workflows
-- Administrative reporting
+- Point of Sale and cashier workflows
+- Inventory, purchasing, and delivery management
 
-[Explore Repository →](https://github.com/Fbi-Boy/madura-mart)
+[View repository](https://github.com/Fbi-Boy/madura-mart)
 
----
+### 3. Bank Sampah Sahabat Ibu — Gemi
+**Laravel · REST API · Flutter**
 
-### 03. Bank Sampah Sahabat Ibu
+A web and mobile application for supporting waste-bank operations and community services.
 
-**Laravel · Flutter · API Development**
+- Waste categories and price management
+- Citizen and waste-deposit management
+- Savings balance and transaction records
+- Flutter mobile app integrated with a Laravel API
 
-A web and mobile application concept for managing waste bank operations and community services.
+[View Laravel repository](https://github.com/erxdsgn/bank-sampah-sahabat-ibu)
 
-- Waste category and pricing management
-- Citizen management
-- Waste deposit verification
-- Balance and financial management
-- Mobile application integration
+### 4. SIM-BangUM
+**Laravel · Tailwind CSS · Role-Based Access**
 
-[Explore Laravel Repository →](https://github.com/erxdsgn/bank-sampah-sahabat-ibu)
+A management information system with administrative modules and role-specific workflows.
 
----
+- Correspondence and disposition
+- Asset, vehicle, and room management
+- Travel, inventory, and archive modules
 
-### 04. PT Putra Prananta
+[View repository](https://github.com/Fbi-Boy/Sim-BangUM)
 
+### 5. PT Putra Prananta
 **Laravel · Tailwind CSS · Alpine.js**
 
-A modern company profile website focused on clean frontend implementation and responsive presentation.
+A company website and digital platform project built with a Laravel-based stack.
 
-[Explore Repository →](https://github.com/Fbi-Boy/pt-putra-prananta-website)
+[View repository](https://github.com/Fbi-Boy/pt-putra-prananta-website)
 
 ---
 
-## 04 / GITHUB ANALYTICS
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="./assets/github-analytics-v25.svg" width="100%" alt="GitHub analytics"/>
-
-</div>
-
----
-
-## 05 / CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="./assets/contribution-activity.svg" width="100%" alt="Contribution activity"/>
-
-</div>
-
----
-
-## 06 / CURRENT INTERESTS
-
-| Area | Focus |
-|---|---|
-| Backend Engineering | Laravel, API design, database optimization |
-| Frontend Engineering | Modern UI, responsive design, interactions |
-| AI Engineering | AI agents, automation, orchestration |
-| System Design | Architecture, scalability, security |
-| Computer Science | Algorithms, data structures, computing fundamentals |
-
----
-
-## 07 / DEVELOPER PHILOSOPHY
-
-<div align="center">
-
-### Build with purpose.  
-### Engineer with discipline.  
-### Improve without stopping.
+<img src="./assets/github-analytics-v25.svg" width="100%" alt="GitHub statistics and contribution analytics" />
 
 <br/>
 
-<a href="https://github.com/Fbi-Boy">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-9333EA?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="./assets/contribution-activity.svg" width="100%" alt="GitHub contribution activity over time" />
 
-<br/><br/>
+</div>
 
-<sub>F4B0Y · Software Developer</sub>
+## 🎯 Current Focus
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:21152E,50:7135A8,100:A855F7" width="100%" alt="Footer"/>
+| Area | What I'm improving |
+|---|---|
+| Backend Engineering | Laravel, REST APIs, database design |
+| Mobile Development | Flutter, API integration, app architecture |
+| AI & Automation | AI agents, tool use, workflow orchestration |
+| Software Engineering | Clean code, debugging, system design |
+| Developer Workflow | Git, GitHub, testing, and documentation |
+
+## 🤝 Connect
+
+- GitHub: [@Fbi-Boy](https://github.com/Fbi-Boy)
+
+<div align="center">
+
+---
+
+### Build with curiosity. Engineer with purpose. Keep improving.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:111827,45:312e81,100:7c3aed" width="100%" alt="Purple wave footer" />
+
+<sub>F4B0Y · Crafted with consistency ☕</sub>
 
 </div>
